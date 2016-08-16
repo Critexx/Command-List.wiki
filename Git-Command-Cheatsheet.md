@@ -1,4 +1,3 @@
-# Git Command Cheatsheet
 |Command | Description|
 |--------|------------|
 |pwd					|aktueller Directory|
