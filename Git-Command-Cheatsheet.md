@@ -8,11 +8,12 @@
 |git add * oder .			|added alle veränderten oder neuen Dateien|
 |git reset HEAD [dateiname]		|macht "add" wieder rückgänging|
 |git commit -m "commit nachricht"	|commit erzeugen|
-|git branch                             |zeigt alle branches an|
+|git branch				|zeigt alle branches an|
 |git clone "addresse"			|Holt eine Kopie des Repositorys|
 |git log				|Zeigt alle commits|
 |git remote add origin [github addresse]|verbindet das lokale repository mit gibhub|
 |git push -u origin master		|origin ist der remote name und master der branch name|
+|git pull origin master			|holt den aktuellen master|
 |git tag -a v1.0 -m "first version"	|erzeugt ein versions Tags|
 |git tag				|zeigt alle vorhandenen Tags|
 
