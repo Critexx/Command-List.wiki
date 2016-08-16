@@ -1,4 +1,4 @@
-* pwd					-> aktueller Directory
+> * pwd					-> aktueller Directory
 * cd "C:\Users\Critex\Documents\"		-> Directory ändern
 * git init				-> initialisiert ein lokales Repository. Erzeugt .git Datei
 * git status				-> zeigt aktuellen Status an
